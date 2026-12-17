@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17 10:36",
+  "generatedAt": "2026-12-17 16:57",
   "benchmark": "^NSEMDCP50",
   "records": [
     {
@@ -72,7 +72,7 @@
       "technicalScore": 10,
       "technicalNote": "Price is above the 200dma; relative strength is below its 50-day average",
       "rsi14": 40.81,
-      "rsVs50Pct": -7.14877232632386,
+      "rsVs50Pct": -7.148772326323849,
       "rs3mPct": -12.555317871221883,
       "pfSignal": "Falling P&F column, wait for reversal",
       "above50DMA": false,
@@ -130,7 +130,7 @@
       "technicalScore": 80,
       "technicalNote": "Price is above the 50dma; price is above the 200dma; relative strength is above its 50-day average; rsi is extended; p&f shows a bullish breakout",
       "rsi14": 81.35,
-      "rsVs50Pct": 14.183610775791156,
+      "rsVs50Pct": 14.183610775791134,
       "rs3mPct": 12.148373851863159,
       "pfSignal": "Bullish P&F breakout",
       "above50DMA": true,
@@ -159,7 +159,7 @@
       "technicalScore": 10,
       "technicalNote": "Price is above the 200dma; relative strength is below its 50-day average",
       "rsi14": 38.04,
-      "rsVs50Pct": -10.170882066419917,
+      "rsVs50Pct": -10.170882066419928,
       "rs3mPct": -5.500322130480074,
       "pfSignal": "Falling P&F column, wait for reversal",
       "above50DMA": false,
